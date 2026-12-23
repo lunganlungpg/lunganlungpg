@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" width="100%" alt="Lunganlung P. G. Agricultural statistics, experimental design and machine learning" />
+<img src="assets/banner.png" width="100%" alt="Lunganlung P. G. Agricultural statistics, experimental design and machine learning" />
 
 I'm a Ph.D. research scholar in Agricultural Statistics at [ICAR-IASRI](https://iasri.icar.gov.in/), New Delhi. I work on how to lay out field experiments, how to forecast crop yield, and how to use machine learning on crop and climate data. Most of it ends up here as R and Python code you can run.
 
