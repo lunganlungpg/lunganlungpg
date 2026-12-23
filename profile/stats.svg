@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #ffd84d;
+            fill: #14213a;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -22,7 +22,7 @@
           }
           
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #aab3c5;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #3b4660;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -33,7 +33,7 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #aab3c5;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #3b4660;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #ff8a1f;
+      fill: #c9441f;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #ff3b5c;
+      stroke: #2443b8;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #ff3b5c;
+      stroke: #2443b8;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -110,7 +110,7 @@
             gradientTransform="rotate(35)"
             gradientUnits="userSpaceOnUse"
           >
-            <stop offset="0%" stop-color="#06070d" />,<stop offset="100%" stop-color="#141a2e" />
+            <stop offset="0%" stop-color="#f4efe3" />,<stop offset="100%" stop-color="#f4efe3" />
           </linearGradient>
           
         </defs>
@@ -123,7 +123,7 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#262c44"
+          stroke="#f4efe3"
           width="469"
           fill="url(#gradient)"
           stroke-opacity="1"
