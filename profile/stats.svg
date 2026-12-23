@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Lungh&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 275, Total PRs: 37, Total Issues: 5, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 279, Total PRs: 34, Total Issues: 5, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 214.230651944372;
+        stroke-dashoffset: 215.73236046038676;
       }
     }
   
@@ -105,13 +105,6 @@
         
         <defs>
           
-          <linearGradient
-            id="gradient"
-            gradientTransform="rotate(35)"
-            gradientUnits="userSpaceOnUse"
-          >
-            <stop offset="0%" stop-color="#f4efe3" />,<stop offset="100%" stop-color="#f4efe3" />
-          </linearGradient>
           
         </defs>
         
@@ -125,7 +118,7 @@
           height="99%"
           stroke="#f4efe3"
           width="469"
-          fill="url(#gradient)"
+          fill="#f4efe3"
           stroke-opacity="1"
         />
 
@@ -160,7 +153,7 @@
           Top
         </text>
         <text x="-5" y="12" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="percentile-rank-value" class="rank-percentile-text">
-          85.2%
+          85.8%
         </text>
       
         </g>
@@ -194,7 +187,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >275</text>
+      >279</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -209,7 +202,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >37</text>
+      >34</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
