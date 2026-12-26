@@ -22,9 +22,74 @@ These open as interactive pages, with nothing to install.
 | Page | What you can do |
 | :-- | :-- |
 | [Field trial design](https://lunganlungpg.github.io/SpatioTemporal/) | Balance a layout, see how spatial correlation distorts a t-test, choose flight dates |
+| [Field Season, a game](https://lunganlungpg.github.io/doe-arcade/) | Lay out trials on fields you cannot see through, survive hail and Reviewer 2, challenge a friend |
+| [The p-Hacker's Crime Lab](https://lunganlungpg.github.io/experimental-design-gone-wrong/) | Commit the classic mistakes of experimental design and watch the p-values lie |
 | [Splines](https://lunganlungpg.github.io/Splines/) | Drag a curve into shape, tune the smoothing, compare ways of joining points |
 | [Gradient boosting](https://lunganlungpg.github.io/gradient-boosting-/) | Run three experiments and take a quiz |
 | [RBF kernel](https://lunganlungpg.github.io/rbf-kernel-/) | Change γ, add your own points and watch a classifier update |
+| [Gaussian processes](https://lunganlungpg.github.io/gaussian-process-/) | Click to add data, change the kernel and watch the uncertainty move |
+
+<details>
+<summary><b>29 more pages about designing experiments</b></summary>
+<br>
+
+Each is a page to try and a repository with the code, the mathematics and tests.
+
+**Plan a trial**
+
+| Page | What you can do |
+| :-- | :-- |
+| [budget-pareto-doe](https://lunganlungpg.github.io/budget-pareto-doe/) | Divide a budget over replicates, plots, sampling days and drone flights |
+| [protocol-to-doe-compiler](https://lunganlungpg.github.io/protocol-to-doe-compiler/) | Paste a protocol in plain English, get the design, the model and the confounding |
+| [prior-elicitor-doe](https://lunganlungpg.github.io/prior-elicitor-doe/) | Turn field knowledge in words into a prior, and the prior into a layout |
+| [origami-splitplot](https://lunganlungpg.github.io/origami-splitplot/) | Unfold a split plot in three dimensions to see its error terms |
+| [diff-oed-mixed](https://lunganlungpg.github.io/diff-oed-mixed/) | Find a layout for a mixed model by gradient search |
+| [woodbury-swap-core](https://lunganlungpg.github.io/woodbury-swap-core/) | See why one swap of two plots can be judged in constant time |
+| [qubo-doe](https://lunganlungpg.github.io/qubo-doe/) | Write block designs and Latin squares as spin problems and solve them |
+| [grobner-alias-doe](https://lunganlungpg.github.io/grobner-alias-doe/) | List which effects a factorial design cannot tell apart |
+| [survival-censoring-doe](https://lunganlungpg.github.io/survival-censoring-doe/) | Choose inspection days for germination, flowering or pests |
+
+**Check a layout**
+
+| Page | What you can do |
+| :-- | :-- |
+| [doe-unit-test](https://lunganlungpg.github.io/doe-unit-test/) | Find confounding, pseudoreplication and too little power in a design table |
+| [randomization-audit](https://lunganlungpg.github.io/randomization-audit/) | Test whether the F test still holds for an optimised layout |
+| [sonify-doe](https://lunganlungpg.github.io/sonify-doe/) | Listen to a layout: clean ones are in tune, confounded ones are not |
+| [adversarial-redteam-doe](https://lunganlungpg.github.io/adversarial-redteam-doe/) | Let an opponent look for the field trend that hurts most |
+| [misspec-doe-bench](https://lunganlungpg.github.io/misspec-doe-bench/) | Compare layouts when the model of the field is wrong |
+| [wasserstein-dro-doe](https://lunganlungpg.github.io/wasserstein-dro-doe/) | Look for layouts that stay good when past seasons mislead |
+| [conformal-doe](https://lunganlungpg.github.io/conformal-doe/) | Get intervals that need no normal distribution |
+
+**Fields, plots and drones**
+
+| Page | What you can do |
+| :-- | :-- |
+| [drone-swarm-tour-doe](https://lunganlungpg.github.io/drone-swarm-tour-doe/) | Plan which plots to measure and the flight between them |
+| [gnn-irregular-doe](https://lunganlungpg.github.io/gnn-irregular-doe/) | Draw a field of any shape and let a small network lay it out |
+| [causal-spillover-doe](https://lunganlungpg.github.io/causal-spillover-doe/) | Separate the effect of a treatment from the effect on its neighbours |
+| [trial-rescue-doe](https://lunganlungpg.github.io/trial-rescue-doe/) | See what is left after a flood, and what to sow again |
+| [federated-met-doe](https://lunganlungpg.github.io/federated-met-doe/) | Connect trials of several institutions without sharing yields |
+
+**Runs one after another**
+
+| Page | What you can do |
+| :-- | :-- |
+| [bio-ferment-adaptive](https://lunganlungpg.github.io/bio-ferment-adaptive/) | Improve a sourdough or kombucha recipe batch by batch |
+| [carryover-doe-gym](https://lunganlungpg.github.io/carryover-doe-gym/) | Plan crossover trials with carry-over and drop-out |
+| [prompt-factorial-lab](https://lunganlungpg.github.io/prompt-factorial-lab/) | Find out which part of a prompt matters |
+| [causal-dag-doe](https://lunganlungpg.github.io/causal-dag-doe/) | Find the fewest experiments that show what causes what |
+| [tabular-fm-doe](https://lunganlungpg.github.io/tabular-fm-doe/) | Predict from 4 to 30 runs without fitting a model |
+
+**For everyone**
+
+| Page | What you can do |
+| :-- | :-- |
+| [doe-time-machine](https://lunganlungpg.github.io/doe-time-machine/) | Replay famous trials with the original tea, barley, wheat and pea data |
+| [crowd-kitchen-doe](https://lunganlungpg.github.io/crowd-kitchen-doe/) | Rank twenty recipes with many people who taste three each |
+| [art-generative-latin](https://lunganlungpg.github.io/art-generative-latin/) | Make posters and quilts from Latin squares |
+
+</details>
 
 ### More projects
 
