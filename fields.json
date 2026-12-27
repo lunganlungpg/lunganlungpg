@@ -1,0 +1,346 @@
+{
+ "fields": [
+  {
+   "title": "Play and learn",
+   "crop": "mustard",
+   "plots": [
+    {
+     "slug": "doe-arcade",
+     "shape": "hail",
+     "label": [
+      "Play a season",
+      "of field trials"
+     ],
+     "does": "Lay out trials on fields you cannot see through, survive hail and Reviewer 2, challenge a friend"
+    },
+    {
+     "slug": "experimental-design-gone-wrong",
+     "shape": "magnifier",
+     "label": [
+      "Break the rules",
+      "of good design"
+     ],
+     "does": "Commit the classic mistakes of experimental design and watch the p-values lie"
+    },
+    {
+     "slug": "doe-time-machine",
+     "shape": "tea",
+     "label": [
+      "Rerun famous",
+      "old trials"
+     ],
+     "does": "Replay famous trials with the original tea, barley, wheat and pea data"
+    },
+    {
+     "slug": "SpatioTemporal",
+     "shape": "plots",
+     "label": [
+      "Learn how to lay",
+      "out a field trial"
+     ],
+     "does": "Balance a layout, see how spatial correlation distorts a t-test, choose flight dates"
+    },
+    {
+     "slug": "Splines",
+     "shape": "spline",
+     "label": [
+      "Bend a curve",
+      "into shape"
+     ],
+     "does": "Drag a curve into shape, tune the smoothing, compare ways of joining points"
+    },
+    {
+     "slug": "gradient-boosting-",
+     "shape": "trees",
+     "label": [
+      "Grow a model",
+      "from small trees"
+     ],
+     "does": "Run three experiments with gradient boosting and take a quiz"
+    },
+    {
+     "slug": "rbf-kernel-",
+     "shape": "classes",
+     "label": [
+      "Draw the line",
+      "between classes"
+     ],
+     "does": "Change γ, add your own points and watch a classifier update"
+    },
+    {
+     "slug": "gaussian-process-",
+     "shape": "band",
+     "label": [
+      "Predict, and say",
+      "how sure you are"
+     ],
+     "does": "Click to add data, change the kernel and watch the uncertainty move"
+    },
+    {
+     "slug": "art-generative-latin",
+     "shape": "latin",
+     "label": [
+      "Make art from",
+      "Latin squares"
+     ],
+     "does": "Make posters and quilts from Latin squares"
+    },
+    {
+     "slug": "origami-splitplot",
+     "shape": "fold",
+     "label": [
+      "Unfold a split",
+      "plot in 3D"
+     ],
+     "does": "Unfold a split plot in three dimensions to see its error terms"
+    },
+    {
+     "slug": "crowd-kitchen-doe",
+     "shape": "bowl",
+     "label": [
+      "Rank recipes",
+      "by tasting"
+     ],
+     "does": "Rank twenty recipes with many people who taste three each"
+    },
+    {
+     "slug": "bio-ferment-adaptive",
+     "shape": "loaf",
+     "label": [
+      "Improve bread,",
+      "batch by batch"
+     ],
+     "does": "Improve a sourdough or kombucha recipe batch by batch"
+    }
+   ]
+  },
+  {
+   "title": "Plan an experiment",
+   "crop": "linseed",
+   "plots": [
+    {
+     "slug": "budget-pareto-doe",
+     "shape": "rupee",
+     "label": [
+      "Split a budget",
+      "for a trial"
+     ],
+     "does": "Divide a budget over replicates, plots, sampling days and drone flights"
+    },
+    {
+     "slug": "protocol-to-doe-compiler",
+     "shape": "paper",
+     "label": [
+      "Turn a protocol",
+      "into a design"
+     ],
+     "does": "Paste a protocol in plain English, get the design, the model and the confounding"
+    },
+    {
+     "slug": "prior-elicitor-doe",
+     "shape": "bell",
+     "label": [
+      "Put a hunch",
+      "into numbers"
+     ],
+     "does": "Turn field knowledge in words into a prior, and the prior into a layout"
+    },
+    {
+     "slug": "survival-censoring-doe",
+     "shape": "steps",
+     "label": [
+      "Choose the days",
+      "to inspect"
+     ],
+     "does": "Choose inspection days for germination, flowering or pests"
+    },
+    {
+     "slug": "drone-swarm-tour-doe",
+     "shape": "drone",
+     "label": [
+      "Plan a flight",
+      "over the plots"
+     ],
+     "does": "Plan which plots to measure and the flight between them"
+    },
+    {
+     "slug": "gnn-irregular-doe",
+     "shape": "field",
+     "label": [
+      "Use a field",
+      "of any shape"
+     ],
+     "does": "Draw a field of any shape and let a small network lay it out"
+    },
+    {
+     "slug": "federated-met-doe",
+     "shape": "bridge",
+     "label": [
+      "Link trials of",
+      "many institutes"
+     ],
+     "does": "Connect trials of several institutions without sharing yields"
+    },
+    {
+     "slug": "carryover-doe-gym",
+     "shape": "cross",
+     "label": [
+      "Plan a crossover",
+      "trial"
+     ],
+     "does": "Plan crossover trials with carry-over and drop-out"
+    },
+    {
+     "slug": "prompt-factorial-lab",
+     "shape": "speech",
+     "label": [
+      "Test the parts",
+      "of a prompt"
+     ],
+     "does": "Find out which part of a prompt matters"
+    },
+    {
+     "slug": "diff-oed-mixed",
+     "shape": "slope",
+     "label": [
+      "Roll downhill to",
+      "a better layout"
+     ],
+     "does": "Find a layout for a mixed model by gradient search"
+    },
+    {
+     "slug": "woodbury-swap-core",
+     "shape": "swap",
+     "label": [
+      "Swap two plots,",
+      "see what changes"
+     ],
+     "does": "See why one swap of two plots can be judged in constant time"
+    },
+    {
+     "slug": "qubo-doe",
+     "shape": "spin",
+     "label": [
+      "Solve a design",
+      "with magnets"
+     ],
+     "does": "Write block designs and Latin squares as spin problems and solve them"
+    }
+   ]
+  },
+  {
+   "title": "Check a design, read the result",
+   "crop": "amaranth",
+   "plots": [
+    {
+     "slug": "doe-unit-test",
+     "shape": "tick",
+     "label": [
+      "Check a design",
+      "for mistakes"
+     ],
+     "does": "Find confounding, pseudoreplication and too little power in a design table"
+    },
+    {
+     "slug": "randomization-audit",
+     "shape": "dice",
+     "label": [
+      "Audit your",
+      "randomisation"
+     ],
+     "does": "Test whether the F test still holds for an optimised layout"
+    },
+    {
+     "slug": "sonify-doe",
+     "shape": "note",
+     "label": [
+      "Listen to",
+      "a layout"
+     ],
+     "does": "Listen to a layout: clean ones are in tune, confounded ones are not"
+    },
+    {
+     "slug": "adversarial-redteam-doe",
+     "shape": "pawn",
+     "label": [
+      "Face an opponent",
+      "in the soil"
+     ],
+     "does": "Let an opponent look for the field trend that hurts most"
+    },
+    {
+     "slug": "misspec-doe-bench",
+     "shape": "peg",
+     "label": [
+      "Design with",
+      "the wrong model"
+     ],
+     "does": "Compare layouts when the model of the field is wrong"
+    },
+    {
+     "slug": "wasserstein-dro-doe",
+     "shape": "sun",
+     "label": [
+      "Prepare for an",
+      "unusual season"
+     ],
+     "does": "Look for layouts that stay good when past seasons mislead"
+    },
+    {
+     "slug": "grobner-alias-doe",
+     "shape": "alias",
+     "label": [
+      "See which effects",
+      "get mixed up"
+     ],
+     "does": "List which effects a factorial design cannot tell apart"
+    },
+    {
+     "slug": "trial-rescue-doe",
+     "shape": "flood",
+     "label": [
+      "Rescue a",
+      "flooded trial"
+     ],
+     "does": "See what is left after a flood, and what to sow again"
+    },
+    {
+     "slug": "causal-spillover-doe",
+     "shape": "ripple",
+     "label": [
+      "Measure effects",
+      "on neighbours"
+     ],
+     "does": "Separate the effect of a treatment from the effect on its neighbours"
+    },
+    {
+     "slug": "causal-dag-doe",
+     "shape": "causes",
+     "label": [
+      "Find out what",
+      "causes what"
+     ],
+     "does": "Find the fewest experiments that show what causes what"
+    },
+    {
+     "slug": "conformal-doe",
+     "shape": "intervals",
+     "label": [
+      "Get intervals",
+      "you can trust"
+     ],
+     "does": "Get intervals that need no normal distribution"
+    },
+    {
+     "slug": "tabular-fm-doe",
+     "shape": "table",
+     "label": [
+      "Predict from",
+      "very few runs"
+     ],
+     "does": "Predict from 4 to 30 runs without fitting a model"
+    }
+   ]
+  }
+ ]
+}
