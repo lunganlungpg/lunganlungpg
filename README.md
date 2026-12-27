@@ -1,108 +1,65 @@
 <p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/name-phone.svg">
-  <img src="assets/name.svg" width="100%" alt="Lunganlung P. G., written over a map of wheat yield">
-</picture>
+  <img src="assets/hero-banner.png" width="100%" alt="Lunganlung P. G. — Agricultural Statistics, Optimal Experimental Design & Agri-ML">
+</p>
+
+<p align="center">
+  <img src="assets/stats-strip.png" width="100%" alt="61 Public Repositories, 31+ Interactive Browser Labs, 6 R and Python Packages, 5 Docker Containers">
 </p>
 
 <div align="center">
 
-### Ph.D. Scholar in Agricultural Statistics · [ICAR-IASRI, New Delhi](https://iasri.icar.gov.in/)
-
-*Designing fair field experiments, spatio-temporal trial schedules, and machine learning pipelines for agricultural and climate data.*
-
-[![Institution](https://img.shields.io/badge/ICAR--IASRI-New%20Delhi-2E7D32?style=flat-square)](https://iasri.icar.gov.in/)
-[![Focus](https://img.shields.io/badge/Research-Experimental%20Design%20%26%20Agri%20ML-1565C0?style=flat-square)](#research-areas)
-[![Packages](https://img.shields.io/badge/Packages-R%20%7C%20Python%20%7C%20C%2B%2B%20%7C%20Docker-455A64?style=flat-square)](#installable-research-software)
-[![Email](https://img.shields.io/badge/Contact-lunganlungpg%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:lunganlungpg@gmail.com)
+[![ICAR-IASRI](https://img.shields.io/badge/ICAR--IASRI-New%20Delhi-10B981?style=for-the-badge)](https://iasri.icar.gov.in/)
+[![Email](https://img.shields.io/badge/Contact-lunganlungpg%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lunganlungpg@gmail.com)
+[![Research](https://img.shields.io/badge/Focus-Optimal%20DoE%20%7C%20Biostatistics%20%7C%20Agri--ML-F59E0B?style=for-the-badge)](#research-pillars)
 
 </div>
 
-> **Why the wheat map above?** It shows yield across 500 identical 1910 wheat plots grown the same way—yet the best plot yielded nearly twice the worst. Good experimental design lets us compare treatments fairly on land like that.
-
 ---
 
-## Visual Research Showcase
+## Research Pillars
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://lunganlungpg.github.io/SpatioTemporal/">
-        <img src="assets/space-and-time.svg" width="100%" alt="Trials in space and time">
+    <td width="33.3%" align="center">
+      <a href="https://github.com/lunganlungpg/aiml_sp-tm">
+        <img src="assets/pillar-doe.png" width="100%" alt="Pillar 01: Optimal and Spatio-Temporal Experimental Design">
       </a>
-      <br>
-      <b>Spatio-Temporal Field Trials</b><br>
-      <sub>Growth curves &amp; optimal observation/flight schedules</sub><br>
-      <a href="https://lunganlungpg.github.io/SpatioTemporal/">Live Demo</a> · <a href="https://github.com/lunganlungpg/aiml_sp-tm">R Package (<code>aimlsptm</code>)</a>
     </td>
-    <td width="50%" align="center">
-      <a href="https://lunganlungpg.github.io/Max-min-Design/">
-        <img src="assets/max-min-design.svg" width="100%" alt="Max-min power-optimal design">
-      </a>
-      <br>
-      <b>Max-Min Power-Optimal Design</b><br>
-      <sub>Optimal sample allocation for binary-outcome trials</sub><br>
-      <a href="https://lunganlungpg.github.io/Max-min-Design/">Live App</a> · <a href="https://github.com/lunganlungpg/Max-min-Design">R / Python / APK</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
+    <td width="33.3%" align="center">
       <a href="https://github.com/lunganlungpg/agribiostat">
-        <img src="assets/agristat.svg" width="100%" alt="agristat for R">
+        <img src="assets/pillar-biostat.png" width="100%" alt="Pillar 02: Agricultural Biostatistics and Field Analytics">
       </a>
-      <br>
-      <b><code>agristat</code> — Agricultural Biostatistics</b><br>
-      <sub>Layouts, ANOVA, AMMI biplots, GWAS &amp; thesis assembly</sub><br>
-      <a href="https://github.com/lunganlungpg/agribiostat">R Package &amp; Docs</a>
     </td>
-    <td width="50%" align="center">
-      <a href="https://lunganlungpg.github.io/Splines/">
-        <img src="assets/splines.svg" width="100%" alt="Splines">
+    <td width="33.3%" align="center">
+      <a href="https://github.com/lunganlungpg/agri-rf-forecasting">
+        <img src="assets/pillar-agriml.png" width="100%" alt="Pillar 03: Machine Learning for Crops, Climate and Plant Health">
       </a>
-      <br>
-      <b>Smoothing Splines</b><br>
-      <sub>Interactive basis functions &amp; smooth curve assembly</sub><br>
-      <a href="https://lunganlungpg.github.io/Splines/">Live Explorer</a> · <a href="https://github.com/lunganlungpg/Splines">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://lunganlungpg.github.io/doe-arcade/">
-        <img src="assets/field-season.svg" width="100%" alt="Field Season DoE Arcade">
-      </a>
-      <br>
-      <b>Field Season (DoE Arcade)</b><br>
-      <sub>Sow varieties on hidden soil gradients &amp; beat design bots</sub><br>
-      <a href="https://lunganlungpg.github.io/doe-arcade/">Play in Browser</a> · <a href="https://github.com/lunganlungpg/doe-arcade">Code</a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://lunganlungpg.github.io/doe-time-machine/">
-        <img src="assets/old-trials.svg" width="100%" alt="DoE Time Machine">
-      </a>
-      <br>
-      <b>DoE Time Machine</b><br>
-      <sub>Replay classic Fisher &amp; Yates trials with original data</sub><br>
-      <a href="https://lunganlungpg.github.io/doe-time-machine/">Launch App</a> · <a href="https://github.com/lunganlungpg/doe-time-machine">Code</a>
     </td>
   </tr>
 </table>
 
 ---
 
-## Research Areas
+## Featured Research Software
 
-| Research Pillar | Core Problems & Methods | Flagship Repositories |
-| :--- | :--- | :--- |
-| **1. Optimal & Spatio-Temporal DoE** | Resolvable incomplete-block layouts, AI/ML-guided observation schedules, max-min power allocation, stage-aware DSD follow-ups, $O(1)$ Woodbury swaps | [`aiml_sp-tm`](https://github.com/lunganlungpg/aiml_sp-tm) · [`Max-min-Design`](https://github.com/lunganlungpg/Max-min-Design) · [`stage-aware-dsd-followup`](https://github.com/lunganlungpg/stage-aware-dsd-followup) · [`woodbury-swap-core`](https://github.com/lunganlungpg/woodbury-swap-core) |
-| **2. Agricultural Biostatistics & Field Analytics** | End-to-end field trial analysis (CRD, RCBD, AMMI biplots, GWAS, CLD), serverless browser analytics via webR/Shinylive, thesis-ready reporting | [`agribiostat`](https://github.com/lunganlungpg/agribiostat) · [`field-trial-analyser`](https://github.com/lunganlungpg/field-trial-analyser) · [`AgriDesignBench`](https://github.com/lunganlungpg/AgriDesignBench) |
-| **3. ML for Crops, Climate & Plant Health** | Lagged time-series yield forecasting, kernel & SVM crop classification, spline modeling, deep-learning leaf disease diagnosis | [`agri-rf-forecasting`](https://github.com/lunganlungpg/agri-rf-forecasting) · [`agri-svm-classification`](https://github.com/lunganlungpg/agri-svm-classification) · [`rabi-crop-doctor`](https://github.com/lunganlungpg/rabi-crop-doctor) · [`Splines`](https://github.com/lunganlungpg/Splines) |
+| Project | Research Area | What It Does | Links |
+| :--- | :--- | :--- | :--- |
+| **`aiml_sp-tm`** | Spatio-Temporal DoE | AI/ML-guided resolvable incomplete-block layouts & observation schedules (`aimlsptm` R package) | [Repo](https://github.com/lunganlungpg/aiml_sp-tm) · [Live Demo](https://lunganlungpg.github.io/SpatioTemporal/) |
+| **`Max-min-Design`** | Optimal Allocation | Max-min power-optimal sample sizes for pairwise binary-outcome comparisons (Web, APK, R & Python) | [Repo](https://github.com/lunganlungpg/Max-min-Design) · [Live App](https://lunganlungpg.github.io/Max-min-Design/) |
+| **`stage-aware-dsd-followup`** | Screening Designs | Interactive preprint + Python/R software for stage-aware follow-up of definitive screening designs | [Repo](https://github.com/lunganlungpg/stage-aware-dsd-followup) |
+| **`woodbury-swap-core`** | Computational DoE | C++ engine with Python/R bindings evaluating A-optimal design swaps in constant time | [Repo](https://github.com/lunganlungpg/woodbury-swap-core) · [Live Demo](https://lunganlungpg.github.io/woodbury-swap-core/) |
+| **`agribiostat` (`agristat`)** | Biostatistics | R suite covering field layouts, ANOVA, post-hoc tests, AMMI biplots, GWAS & thesis assembly | [Repo](https://github.com/lunganlungpg/agribiostat) |
+| **`field-trial-analyser`** | Serverless Analytics | Privacy-first ANOVA, CLD & diagnostics running in-browser via R, Shiny & Shinylive (webR) | [Repo](https://github.com/lunganlungpg/field-trial-analyser) |
+| **`agri-rf-forecasting`** | Agri-ML | Random forest lagged time-series modeling for crop yield forecasting in Python & R | [Repo](https://github.com/lunganlungpg/agri-rf-forecasting) |
+| **`agri-svm-classification`** | Agri-ML | Support vector machines & kernel methods for crop classification and disease detection | [Repo](https://github.com/lunganlungpg/agri-svm-classification) |
+| **`rabi-crop-doctor`** | Plant Health | Rabi crop leaf disease detection delivered as an Android app, web app, Python & R packages | [Repo](https://github.com/lunganlungpg/rabi-crop-doctor) |
 
 ---
 
-## More Research Projects & Browser Labs
+## Interactive Browser Labs (Zero-Install)
 
 <details>
-<summary><b>Experimental Design & Optimization</b> (12 browser labs)</summary>
+<summary><b>Experimental Design &amp; Optimization</b> (12 browser labs)</summary>
 <br>
 
 | Lab | Focus | Links |
@@ -123,7 +80,7 @@
 </details>
 
 <details>
-<summary><b>Diagnostics, Robustness & Causal Inference</b> (12 browser labs)</summary>
+<summary><b>Diagnostics, Robustness &amp; Causal Inference</b> (12 browser labs)</summary>
 <br>
 
 | Lab | Focus | Links |
@@ -144,11 +101,14 @@
 </details>
 
 <details>
-<summary><b>Interactive Teaching & ML Visual Explorers</b> (7 browser labs)</summary>
+<summary><b>Interactive Teaching &amp; Visual Explorers</b> (10 browser labs)</summary>
 <br>
 
+- **[Field Season (`doe-arcade`)](https://lunganlungpg.github.io/doe-arcade/)** — Game: sow varieties on hidden soil gradients and beat design bots ([code](https://github.com/lunganlungpg/doe-arcade))
+- **[DoE Time Machine](https://lunganlungpg.github.io/doe-time-machine/)** — Replay classic Fisher/Yates trials with original datasets ([code](https://github.com/lunganlungpg/doe-time-machine))
 - **[Experimental Design Gone Wrong](https://lunganlungpg.github.io/experimental-design-gone-wrong/)** — Commit classic design mistakes and watch $p$-values lie ([code](https://github.com/lunganlungpg/experimental-design-gone-wrong))
 - **[Origami Split-Plot](https://lunganlungpg.github.io/origami-splitplot/)** — Unfold 3D nested & crossed trials to visualize error strata ([code](https://github.com/lunganlungpg/origami-splitplot))
+- **[Splines](https://lunganlungpg.github.io/Splines/)** — Interactive basis functions and smooth curve assembly ([code](https://github.com/lunganlungpg/Splines))
 - **[Gradient Boosting](https://lunganlungpg.github.io/gradient-boosting-/)** — Three interactive experiments and a quiz ([code](https://github.com/lunganlungpg/gradient-boosting-))
 - **[Gaussian Processes](https://lunganlungpg.github.io/gaussian-process-/)** — Add observations, switch kernels, and watch uncertainty update ([code](https://github.com/lunganlungpg/gaussian-process-))
 - **[The RBF Kernel](https://lunganlungpg.github.io/rbf-kernel-/)** — Tune $\gamma$ and watch decision boundaries reshape live ([code](https://github.com/lunganlungpg/rbf-kernel-))
