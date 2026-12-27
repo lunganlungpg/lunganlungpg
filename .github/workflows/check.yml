@@ -1,0 +1,24 @@
+# Checks the pictures, the numbers and the links of the profile page.
+name: Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover tests
+      - name: Every link to a page or repository opens
+        run: |
+          bad=0
+          for u in $(grep -oE 'https://(lunganlungpg\.github\.io|github\.com/lunganlungpg)/[A-Za-z0-9_.-]+/?' README.md | sort -u); do
+            code=$(curl -s -o /dev/null -L --retry 3 -w '%{http_code}' "$u")
+            [ "$code" = 200 ] || { echo "$code $u"; bad=1; }
+          done
+          exit $bad
