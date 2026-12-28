@@ -1,19 +1,28 @@
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/field-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/field-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/field-dark.svg">
-  <img src="assets/field-light.svg" width="100%" alt="Lunganlung P. G. A field of 60 plots with varieties A to D. In a random layout variety C stands on soil 2.6% better than the field and B on soil 1.6% worse. After three swaps all four are within 0.1%.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Lunganlung P. G., agricultural statistics and experimental design. A wheat field of 60 plots in front of hills, some plots greener and taller than others.">
 </picture>
 </p>
 
 I design field experiments and write the software to plan and analyse them. I am a PhD scholar in agricultural statistics at [ICAR-IASRI](https://iasri.icar.gov.in/), New Delhi.
 
-The field above is real. In 1910 every plot of it grew the same wheat, and the yields still ranged from 3.2 to 4.6 pounds. A random draw can hand one variety the better soil; three well-chosen swaps make the comparison fair.
-
 [Read the preprint](https://lunganlungpg.github.io/stage-aware-dsd-followup/) · [Play the field game](https://lunganlungpg.github.io/doe-arcade/) · [Email me](mailto:lunganlungpg@gmail.com)
 
 ## Which plot gets which treatment?
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/layout-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/layout-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/layout-dark.svg">
+  <img src="assets/layout-light.svg" width="100%" alt="A field of 60 plots with varieties A to D. In a random layout variety C stands on soil 2.6% better than the field and B on soil 1.6% worse. After three swaps all four are within 0.1%.">
+</picture>
+</p>
+
+This field is real, and so is the one in the banner. In 1910 every plot grew the same wheat, yet yields ranged from 3.2 to 4.6 pounds. A random draw can hand one variety the better soil; three well-chosen swaps even it out.
 
 - [**aimlsptm**](https://github.com/lunganlungpg/aiml_sp-tm): an R package for incomplete-block layouts and observation schedules, planned together with machine learning.
 - [**woodbury-swap-core**](https://github.com/lunganlungpg/woodbury-swap-core): judges a swap of two plots in about 0.1 microseconds, even with 1000 treatments. C++ with Python and R bindings. [Try it](https://lunganlungpg.github.io/woodbury-swap-core/)
@@ -26,11 +35,11 @@ The field above is real. In 1910 every plot of it grew the same wheat, and the y
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dates-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/dates-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/dates-dark.svg">
-  <img src="assets/dates-light.svg" width="100%" alt="Three growth curves over 150 days, with measurements on days 40, 60, 70, 90 and 140.">
+  <img src="assets/dates-light.svg" width="100%" alt="A wheat plant on days 40, 60, 70, 90 and 140, from seedling to ripe ear, each with a drone above it.">
 </picture>
 </p>
 
-Five drone flights on days 40, 60, 70, 90 and 140 suit six genotypes at once. In simulation they compare the timing of growth with 56% less error than a flight every 20 days (the small ticks).
+Five drone flights on days 40, 60, 70, 90 and 140 suit six genotypes at once. In simulation they compare the timing of growth with 56% less error than a flight every 20 days.
 
 - [**SpatioTemporal**](https://github.com/lunganlungpg/SpatioTemporal): twelve worked examples on where to plant, when to measure and which model to fit. [Try it](https://lunganlungpg.github.io/SpatioTemporal/)
 
@@ -41,7 +50,7 @@ Five drone flights on days 40, 60, 70, 90 and 140 suit six genotypes at once. In
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/seeds-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/seeds-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/seeds-dark.svg">
-  <img src="assets/seeds-light.svg" width="100%" alt="480 seeds shared among five treatments: untreated control 180, hydro-priming 60, bio-priming 120, fungicide dressing 60, integrated treatment 60. Equal shares would be 96 each.">
+  <img src="assets/seeds-light.svg" width="100%" alt="480 seeds drawn as dots in five round heads: control 180, bio-priming 120, and hydro-priming, fungicide and integrated treatment 60 each.">
 </picture>
 </p>
 
@@ -51,6 +60,17 @@ A treatment that appears in more comparisons deserves more seeds. Shared this wa
 
 ## What do the results say?
 
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/grains-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/grains-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grains-dark.svg">
+  <img src="assets/grains-light.svg" width="100%" alt="500 grains stacked by yield, from 2.7 to 5.2 pounds, piling up around 4 pounds.">
+</picture>
+</p>
+
+One grain for each of the 500 small plots of 1910. Same wheat, same care, and still this much spread: that is the noise an analysis has to see through.
+
 - [**agristat**](https://github.com/lunganlungpg/agribiostat): an R package that goes from field layout through ANOVA, AMMI biplots and GWAS to thesis tables.
 - [**field-trial-analyser**](https://github.com/lunganlungpg/field-trial-analyser): paste a trial and get the ANOVA. R runs inside your browser, so the data never leave it. [Open it](https://lunganlungpg.github.io/field-trial-analyser/)
 - [**agri-rf-forecasting**](https://github.com/lunganlungpg/agri-rf-forecasting): crop yield forecasts with random forests, in Python and R. [See how it works](https://lunganlungpg.github.io/agri-rf-forecasting/)
@@ -59,11 +79,30 @@ A treatment that appears in more comparisons deserves more seeds. Shared this wa
 
 ## Try an idea in your browser
 
-Nothing to install. Good ones to start with:
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://lunganlungpg.github.io/doe-arcade/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-season-dark.svg"><img src="assets/tile-season-light.svg" width="100%" alt="A field where half of the plots still hide their soil"></picture></a>
+      <br><a href="https://lunganlungpg.github.io/doe-arcade/"><b>Field Season</b></a>
+      <br>Sow on soil you cannot see
+      <br><a href="https://github.com/lunganlungpg/doe-arcade">code</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://lunganlungpg.github.io/experimental-design-gone-wrong/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-wrong-dark.svg"><img src="assets/tile-wrong-light.svg" width="100%" alt="A bell curve whose golden tail earns three stars"></picture></a>
+      <br><a href="https://lunganlungpg.github.io/experimental-design-gone-wrong/"><b>Design Gone Wrong</b></a>
+      <br>Watch p-values lie
+      <br><a href="https://github.com/lunganlungpg/experimental-design-gone-wrong">code</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://lunganlungpg.github.io/doe-time-machine/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-machine-dark.svg"><img src="assets/tile-machine-light.svg" width="100%" alt="A Latin square of five colours in five rows"></picture></a>
+      <br><a href="https://lunganlungpg.github.io/doe-time-machine/"><b>DoE Time Machine</b></a>
+      <br>Replay the trials of Fisher and Yates
+      <br><a href="https://github.com/lunganlungpg/doe-time-machine">code</a>
+    </td>
+  </tr>
+</table>
 
-- [**Field Season**](https://lunganlungpg.github.io/doe-arcade/): sow varieties on soil you cannot see, and try to beat the design bots ([code](https://github.com/lunganlungpg/doe-arcade))
-- [**Experimental Design Gone Wrong**](https://lunganlungpg.github.io/experimental-design-gone-wrong/): commit the classic mistakes and watch p-values lie ([code](https://github.com/lunganlungpg/experimental-design-gone-wrong))
-- [**DoE Time Machine**](https://lunganlungpg.github.io/doe-time-machine/): replay the trials of Fisher and Yates with their original data ([code](https://github.com/lunganlungpg/doe-time-machine))
+More pages, nothing to install:
 
 <details>
 <summary><b>Plan a trial</b> (12 pages)</summary>
@@ -159,4 +198,4 @@ docker run --rm ghcr.io/lunganlungpg/rabi-crop-doctor
 - BSc (Hons.) in Agriculture, Central Agricultural University, Imphal
 - BSc in Zoology, Manipur University
 
-Wheat yields: Mercer and Hall, 1911. The growth curves are sketches; the flight days and seed numbers come from the linked repositories. [How the figures are drawn](tools/draw.py)
+Wheat yields: Mercer and Hall, 1911. The wheat plants are sketches; the flight days and seed numbers come from the linked repositories. [How the figures are drawn](tools/draw.py)

@@ -19,7 +19,7 @@ class Page(unittest.TestCase):
 
     def test_every_picture_has_words_for_screen_readers(self):
         pictures = re.findall(r"<img [^>]+>", README)
-        self.assertEqual(len(pictures), 3)
+        self.assertEqual(len(pictures), 8)
         for tag in pictures:
             self.assertGreater(len(re.search(r'alt="([^"]*)"', tag).group(1)), 20, tag)
 
