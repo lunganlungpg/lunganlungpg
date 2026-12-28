@@ -1,128 +1,126 @@
-<p align="center">
-  <img src="assets/hero-banner.png" width="100%" alt="Lunganlung P. G. — Agricultural Statistics, Optimal Experimental Design & Agri-ML">
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/field-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/field-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/field-dark.svg">
+  <img src="assets/field-light.svg" width="100%" alt="Lunganlung P. G. A field of 60 plots with varieties A to D. In a random layout variety C stands on soil 2.6% better than the field and B on soil 1.6% worse. After three swaps all four are within 0.1%.">
+</picture>
 </p>
 
-<p align="center">
-  <img src="assets/stats-strip.png" width="100%" alt="61 Public Repositories, 31+ Interactive Browser Labs, 6 R and Python Packages, 5 Docker Containers">
+I design field experiments and write the software to plan and analyse them. I am a PhD scholar in agricultural statistics at [ICAR-IASRI](https://iasri.icar.gov.in/), New Delhi.
+
+The field above is real. In 1910 every plot of it grew the same wheat, and the yields still ranged from 3.2 to 4.6 pounds. A random draw can hand one variety the better soil; three well-chosen swaps make the comparison fair.
+
+[Read the preprint](https://lunganlungpg.github.io/stage-aware-dsd-followup/) · [Play the field game](https://lunganlungpg.github.io/doe-arcade/) · [Email me](mailto:lunganlungpg@gmail.com)
+
+## Which plot gets which treatment?
+
+- [**aimlsptm**](https://github.com/lunganlungpg/aiml_sp-tm): an R package for incomplete-block layouts and observation schedules, planned together with machine learning.
+- [**woodbury-swap-core**](https://github.com/lunganlungpg/woodbury-swap-core): judges a swap of two plots in about 0.1 microseconds, even with 1000 treatments. C++ with Python and R bindings. [Try it](https://lunganlungpg.github.io/woodbury-swap-core/)
+- [**stage-aware-dsd-followup**](https://github.com/lunganlungpg/stage-aware-dsd-followup): which runs to add after a definitive screening design. An interactive preprint with Prabhakar Verma. [Read it](https://lunganlungpg.github.io/stage-aware-dsd-followup/)
+
+## When should you measure?
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dates-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/dates-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dates-dark.svg">
+  <img src="assets/dates-light.svg" width="100%" alt="Three growth curves over 150 days, with measurements on days 40, 60, 70, 90 and 140.">
+</picture>
 </p>
 
-<div align="center">
+Five drone flights on days 40, 60, 70, 90 and 140 suit six genotypes at once. In simulation they compare the timing of growth with 56% less error than a flight every 20 days (the small ticks).
 
-[![ICAR-IASRI](https://img.shields.io/badge/ICAR--IASRI-New%20Delhi-10B981?style=for-the-badge)](https://iasri.icar.gov.in/)
-[![Email](https://img.shields.io/badge/Contact-lunganlungpg%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lunganlungpg@gmail.com)
-[![Research](https://img.shields.io/badge/Focus-Optimal%20DoE%20%7C%20Biostatistics%20%7C%20Agri--ML-F59E0B?style=for-the-badge)](#research-pillars)
+- [**SpatioTemporal**](https://github.com/lunganlungpg/SpatioTemporal): twelve worked examples on where to plant, when to measure and which model to fit. [Try it](https://lunganlungpg.github.io/SpatioTemporal/)
 
-</div>
+## How many seeds does each treatment need?
 
----
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/seeds-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/seeds-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/seeds-dark.svg">
+  <img src="assets/seeds-light.svg" width="100%" alt="480 seeds shared among five treatments: untreated control 180, hydro-priming 60, bio-priming 120, fungicide dressing 60, integrated treatment 60. Equal shares would be 96 each.">
+</picture>
+</p>
 
-## Research Pillars
+A treatment that appears in more comparisons deserves more seeds. Shared this way, 480 seeds reach 90% power; equal shares reach 76%.
 
-<table>
-  <tr>
-    <td width="33.3%" align="center">
-      <a href="https://github.com/lunganlungpg/aiml_sp-tm">
-        <img src="assets/pillar-doe.png" width="100%" alt="Pillar 01: Optimal and Spatio-Temporal Experimental Design">
-      </a>
-    </td>
-    <td width="33.3%" align="center">
-      <a href="https://github.com/lunganlungpg/agribiostat">
-        <img src="assets/pillar-biostat.png" width="100%" alt="Pillar 02: Agricultural Biostatistics and Field Analytics">
-      </a>
-    </td>
-    <td width="33.3%" align="center">
-      <a href="https://github.com/lunganlungpg/agri-rf-forecasting">
-        <img src="assets/pillar-agriml.png" width="100%" alt="Pillar 03: Machine Learning for Crops, Climate and Plant Health">
-      </a>
-    </td>
-  </tr>
-</table>
+- [**Max-min-Design**](https://github.com/lunganlungpg/Max-min-Design): sample sizes for yes-or-no outcomes such as germination, building on Singh and Davidov (2026). Web app, Android app, R and Python. [Try it](https://lunganlungpg.github.io/Max-min-Design/)
 
----
+## What do the results say?
 
-## Featured Research Software
+- [**agristat**](https://github.com/lunganlungpg/agribiostat): an R package that goes from field layout through ANOVA, AMMI biplots and GWAS to thesis tables.
+- [**field-trial-analyser**](https://github.com/lunganlungpg/field-trial-analyser): paste a trial and get the ANOVA. R runs inside your browser, so the data never leave it. [Open it](https://lunganlungpg.github.io/field-trial-analyser/)
+- [**agri-rf-forecasting**](https://github.com/lunganlungpg/agri-rf-forecasting): crop yield forecasts with random forests, in Python and R. [See how it works](https://lunganlungpg.github.io/agri-rf-forecasting/)
+- [**agri-svm-classification**](https://github.com/lunganlungpg/agri-svm-classification): crop and disease classification with support vector machines, in Python and R. [See how it works](https://lunganlungpg.github.io/agri-svm-classification/)
+- [**rabi-crop-doctor**](https://github.com/lunganlungpg/rabi-crop-doctor): names leaf diseases of winter crops from a photo, in English and Hindi. Android and web. [Open it](https://lunganlungpg.github.io/rabi-crop-doctor/)
 
-| Project | Research Area | What It Does | Links |
-| :--- | :--- | :--- | :--- |
-| **`aiml_sp-tm`** | Spatio-Temporal DoE | AI/ML-guided resolvable incomplete-block layouts & observation schedules (`aimlsptm` R package) | [Repo](https://github.com/lunganlungpg/aiml_sp-tm) · [Live Demo](https://lunganlungpg.github.io/SpatioTemporal/) |
-| **`Max-min-Design`** | Optimal Allocation | Max-min power-optimal sample sizes for pairwise binary-outcome comparisons (Web, APK, R & Python) | [Repo](https://github.com/lunganlungpg/Max-min-Design) · [Live App](https://lunganlungpg.github.io/Max-min-Design/) |
-| **`stage-aware-dsd-followup`** | Screening Designs | Interactive preprint + Python/R software for stage-aware follow-up of definitive screening designs | [Repo](https://github.com/lunganlungpg/stage-aware-dsd-followup) |
-| **`woodbury-swap-core`** | Computational DoE | C++ engine with Python/R bindings evaluating A-optimal design swaps in constant time | [Repo](https://github.com/lunganlungpg/woodbury-swap-core) · [Live Demo](https://lunganlungpg.github.io/woodbury-swap-core/) |
-| **`agribiostat` (`agristat`)** | Biostatistics | R suite covering field layouts, ANOVA, post-hoc tests, AMMI biplots, GWAS & thesis assembly | [Repo](https://github.com/lunganlungpg/agribiostat) |
-| **`field-trial-analyser`** | Serverless Analytics | Privacy-first ANOVA, CLD & diagnostics running in-browser via R, Shiny & Shinylive (webR) | [Repo](https://github.com/lunganlungpg/field-trial-analyser) |
-| **`agri-rf-forecasting`** | Agri-ML | Random forest lagged time-series modeling for crop yield forecasting in Python & R | [Repo](https://github.com/lunganlungpg/agri-rf-forecasting) |
-| **`agri-svm-classification`** | Agri-ML | Support vector machines & kernel methods for crop classification and disease detection | [Repo](https://github.com/lunganlungpg/agri-svm-classification) |
-| **`rabi-crop-doctor`** | Plant Health | Rabi crop leaf disease detection delivered as an Android app, web app, Python & R packages | [Repo](https://github.com/lunganlungpg/rabi-crop-doctor) |
+## Try an idea in your browser
 
----
+Nothing to install. Good ones to start with:
 
-## Interactive Browser Labs (Zero-Install)
+- [**Field Season**](https://lunganlungpg.github.io/doe-arcade/): sow varieties on soil you cannot see, and try to beat the design bots ([code](https://github.com/lunganlungpg/doe-arcade))
+- [**Experimental Design Gone Wrong**](https://lunganlungpg.github.io/experimental-design-gone-wrong/): commit the classic mistakes and watch p-values lie ([code](https://github.com/lunganlungpg/experimental-design-gone-wrong))
+- [**DoE Time Machine**](https://lunganlungpg.github.io/doe-time-machine/): replay the trials of Fisher and Yates with their original data ([code](https://github.com/lunganlungpg/doe-time-machine))
 
 <details>
-<summary><b>Experimental Design &amp; Optimization</b> (12 browser labs)</summary>
+<summary><b>Plan a trial</b> (12 pages)</summary>
 <br>
 
-| Lab | Focus | Links |
-| :--- | :--- | :--- |
-| **Budget Pareto DoE** | Allocate budgets across replicates, plots, sampling days & drone flights | [App](https://lunganlungpg.github.io/budget-pareto-doe/) · [Code](https://github.com/lunganlungpg/budget-pareto-doe) |
-| **Protocol-to-DoE Compiler** | Plain-English protocol → layout, Hasse diagram, mixed model & confounding | [App](https://lunganlungpg.github.io/protocol-to-doe-compiler/) · [Code](https://github.com/lunganlungpg/protocol-to-doe-compiler) |
-| **Prior Elicitor DoE** | Convert field knowledge & old yield maps into priors and robust layouts | [App](https://lunganlungpg.github.io/prior-elicitor-doe/) · [Code](https://github.com/lunganlungpg/prior-elicitor-doe) |
-| **Survival & Censoring DoE** | Optimal inspection schedules for germination, flowering & pest onset | [App](https://lunganlungpg.github.io/survival-censoring-doe/) · [Code](https://github.com/lunganlungpg/survival-censoring-doe) |
-| **Drone Swarm Tour DoE** | Joint plot selection and UAV flight routing per battery | [App](https://lunganlungpg.github.io/drone-swarm-tour-doe/) · [Code](https://github.com/lunganlungpg/drone-swarm-tour-doe) |
-| **GNN Irregular DoE** | Graph neural network layouts for irregular field geometries | [App](https://lunganlungpg.github.io/gnn-irregular-doe/) · [Code](https://github.com/lunganlungpg/gnn-irregular-doe) |
-| **Federated MET DoE** | Multi-institute bridging trials without sharing raw yield data | [App](https://lunganlungpg.github.io/federated-met-doe/) · [Code](https://github.com/lunganlungpg/federated-met-doe) |
-| **Carryover DoE Gym** | RL environment for crossover trials with carryover, dropout & drift | [App](https://lunganlungpg.github.io/carryover-doe-gym/) · [Code](https://github.com/lunganlungpg/carryover-doe-gym) |
-| **Differentiable OED (Mixed)** | Gradient search over soft field layouts under mixed models | [App](https://lunganlungpg.github.io/diff-oed-mixed/) · [Code](https://github.com/lunganlungpg/diff-oed-mixed) |
-| **QUBO DoE** | Block designs, orthogonal arrays & Latin hypercubes as spin problems | [App](https://lunganlungpg.github.io/qubo-doe/) · [Code](https://github.com/lunganlungpg/qubo-doe) |
-| **Prompt Factorial Lab** | Fractional factorial experiments for LLM prompts & agent settings | [App](https://lunganlungpg.github.io/prompt-factorial-lab/) · [Code](https://github.com/lunganlungpg/prompt-factorial-lab) |
-| **Bio-Ferment Adaptive** | Sequential adaptive design for fermentation & recipe optimization | [App](https://lunganlungpg.github.io/bio-ferment-adaptive/) · [Code](https://github.com/lunganlungpg/bio-ferment-adaptive) |
+- [**Budget Pareto DoE**](https://lunganlungpg.github.io/budget-pareto-doe/): allocate budgets across replicates, plots, sampling days and drone flights ([code](https://github.com/lunganlungpg/budget-pareto-doe))
+- [**Protocol-to-DoE Compiler**](https://lunganlungpg.github.io/protocol-to-doe-compiler/): turns a plain-English protocol into a layout, Hasse diagram and mixed model, and warns about confounding ([code](https://github.com/lunganlungpg/protocol-to-doe-compiler))
+- [**Prior Elicitor DoE**](https://lunganlungpg.github.io/prior-elicitor-doe/): convert field knowledge and old yield maps into priors and robust layouts ([code](https://github.com/lunganlungpg/prior-elicitor-doe))
+- [**Survival & Censoring DoE**](https://lunganlungpg.github.io/survival-censoring-doe/): optimal inspection schedules for germination, flowering and pest onset ([code](https://github.com/lunganlungpg/survival-censoring-doe))
+- [**Drone Swarm Tour DoE**](https://lunganlungpg.github.io/drone-swarm-tour-doe/): joint plot selection and UAV flight routing per battery ([code](https://github.com/lunganlungpg/drone-swarm-tour-doe))
+- [**GNN Irregular DoE**](https://lunganlungpg.github.io/gnn-irregular-doe/): graph neural network layouts for irregular field geometries ([code](https://github.com/lunganlungpg/gnn-irregular-doe))
+- [**Federated MET DoE**](https://lunganlungpg.github.io/federated-met-doe/): multi-institute bridging trials without sharing raw yield data ([code](https://github.com/lunganlungpg/federated-met-doe))
+- [**Carryover DoE Gym**](https://lunganlungpg.github.io/carryover-doe-gym/): RL environment for crossover trials with carryover, dropout and drift ([code](https://github.com/lunganlungpg/carryover-doe-gym))
+- [**Differentiable OED (Mixed)**](https://lunganlungpg.github.io/diff-oed-mixed/): gradient search over soft field layouts under mixed models ([code](https://github.com/lunganlungpg/diff-oed-mixed))
+- [**QUBO DoE**](https://lunganlungpg.github.io/qubo-doe/): block designs, orthogonal arrays and Latin hypercubes as spin problems ([code](https://github.com/lunganlungpg/qubo-doe))
+- [**Prompt Factorial Lab**](https://lunganlungpg.github.io/prompt-factorial-lab/): fractional factorial experiments for LLM prompts and agent settings ([code](https://github.com/lunganlungpg/prompt-factorial-lab))
+- [**Bio-Ferment Adaptive**](https://lunganlungpg.github.io/bio-ferment-adaptive/): sequential adaptive design for fermentation and recipe optimization ([code](https://github.com/lunganlungpg/bio-ferment-adaptive))
 
 </details>
 
 <details>
-<summary><b>Diagnostics, Robustness &amp; Causal Inference</b> (12 browser labs)</summary>
+<summary><b>Test a design before you trust it</b> (12 pages)</summary>
 <br>
 
-| Lab | Focus | Links |
-| :--- | :--- | :--- |
-| **DoE Unit Test** | Automated checks for confounding, pseudoreplication & low power | [App](https://lunganlungpg.github.io/doe-unit-test/) · [Code](https://github.com/lunganlungpg/doe-unit-test) |
-| **Randomization Audit** | Verify whether the $F$-test still holds under optimized layouts | [App](https://lunganlungpg.github.io/randomization-audit/) · [Code](https://github.com/lunganlungpg/randomization-audit) |
-| **Adversarial Red-Team DoE** | Find worst-case field trends, lost plots & correlations against a layout | [App](https://lunganlungpg.github.io/adversarial-redteam-doe/) · [Code](https://github.com/lunganlungpg/adversarial-redteam-doe) |
-| **Misspecification Benchmark** | Stress-test layouts across 7 field surfaces, lost plots & heavy tails | [App](https://lunganlungpg.github.io/misspec-doe-bench/) · [Code](https://github.com/lunganlungpg/misspec-doe-bench) |
-| **Wasserstein DRO DoE** | Distributionally robust layouts when past seasons mislead | [App](https://lunganlungpg.github.io/wasserstein-dro-doe/) · [Code](https://github.com/lunganlungpg/wasserstein-dro-doe) |
-| **Gröbner Alias DoE** | Exact aliasing, word lengths & estimable models via Gröbner bases | [App](https://lunganlungpg.github.io/grobner-alias-doe/) · [Code](https://github.com/lunganlungpg/grobner-alias-doe) |
-| **Trial Rescue DoE** | Recover lost comparisons & size bridging trials after flood or damage | [App](https://lunganlungpg.github.io/trial-rescue-doe/) · [Code](https://github.com/lunganlungpg/trial-rescue-doe) |
-| **Causal Spillover DoE** | Separate direct, neighbor spillover & whole-field treatment effects | [App](https://lunganlungpg.github.io/causal-spillover-doe/) · [Code](https://github.com/lunganlungpg/causal-spillover-doe) |
-| **Causal DAG DoE** | Minimal multi-factor interventions to identify causal graph edges | [App](https://lunganlungpg.github.io/causal-dag-doe/) · [Code](https://github.com/lunganlungpg/causal-dag-doe) |
-| **Conformal DoE** | Distribution-free conformal intervals for blocks, split plots & fields | [App](https://lunganlungpg.github.io/conformal-doe/) · [Code](https://github.com/lunganlungpg/conformal-doe) |
-| **Tabular FM DoE** | In-context neural prediction from 4–30 runs compared with GPs | [App](https://lunganlungpg.github.io/tabular-fm-doe/) · [Code](https://github.com/lunganlungpg/tabular-fm-doe) |
-| **Sonify DoE** | Hear design quality—clean layouts play in tune, confounded ones clash | [App](https://lunganlungpg.github.io/sonify-doe/) · [Code](https://github.com/lunganlungpg/sonify-doe) |
+- [**DoE Unit Test**](https://lunganlungpg.github.io/doe-unit-test/): automated checks for confounding, pseudoreplication and low power ([code](https://github.com/lunganlungpg/doe-unit-test))
+- [**Randomization Audit**](https://lunganlungpg.github.io/randomization-audit/): verify whether the F test still holds under optimized layouts ([code](https://github.com/lunganlungpg/randomization-audit))
+- [**Adversarial Red-Team DoE**](https://lunganlungpg.github.io/adversarial-redteam-doe/): find worst-case field trends, lost plots and correlations against a layout ([code](https://github.com/lunganlungpg/adversarial-redteam-doe))
+- [**Misspecification Benchmark**](https://lunganlungpg.github.io/misspec-doe-bench/): stress-test layouts across 7 field surfaces, lost plots and heavy tails ([code](https://github.com/lunganlungpg/misspec-doe-bench))
+- [**Wasserstein DRO DoE**](https://lunganlungpg.github.io/wasserstein-dro-doe/): distributionally robust layouts when past seasons mislead ([code](https://github.com/lunganlungpg/wasserstein-dro-doe))
+- [**Gröbner Alias DoE**](https://lunganlungpg.github.io/grobner-alias-doe/): exact aliasing, word lengths and estimable models via Gröbner bases ([code](https://github.com/lunganlungpg/grobner-alias-doe))
+- [**Trial Rescue DoE**](https://lunganlungpg.github.io/trial-rescue-doe/): recover lost comparisons and size bridging trials after flood or damage ([code](https://github.com/lunganlungpg/trial-rescue-doe))
+- [**Causal Spillover DoE**](https://lunganlungpg.github.io/causal-spillover-doe/): separate direct, neighbour spillover and whole-field treatment effects ([code](https://github.com/lunganlungpg/causal-spillover-doe))
+- [**Causal DAG DoE**](https://lunganlungpg.github.io/causal-dag-doe/): minimal multi-factor interventions to identify causal graph edges ([code](https://github.com/lunganlungpg/causal-dag-doe))
+- [**Conformal DoE**](https://lunganlungpg.github.io/conformal-doe/): distribution-free conformal intervals for blocks, split plots and fields ([code](https://github.com/lunganlungpg/conformal-doe))
+- [**Tabular FM DoE**](https://lunganlungpg.github.io/tabular-fm-doe/): in-context neural prediction from 4–30 runs compared with GPs ([code](https://github.com/lunganlungpg/tabular-fm-doe))
+- [**Sonify DoE**](https://lunganlungpg.github.io/sonify-doe/): hear design quality: clean layouts play in tune, confounded ones clash ([code](https://github.com/lunganlungpg/sonify-doe))
 
 </details>
 
 <details>
-<summary><b>Interactive Teaching &amp; Visual Explorers</b> (10 browser labs)</summary>
+<summary><b>Learn a method</b> (7 pages)</summary>
 <br>
 
-- **[Field Season (`doe-arcade`)](https://lunganlungpg.github.io/doe-arcade/)** — Game: sow varieties on hidden soil gradients and beat design bots ([code](https://github.com/lunganlungpg/doe-arcade))
-- **[DoE Time Machine](https://lunganlungpg.github.io/doe-time-machine/)** — Replay classic Fisher/Yates trials with original datasets ([code](https://github.com/lunganlungpg/doe-time-machine))
-- **[Experimental Design Gone Wrong](https://lunganlungpg.github.io/experimental-design-gone-wrong/)** — Commit classic design mistakes and watch $p$-values lie ([code](https://github.com/lunganlungpg/experimental-design-gone-wrong))
-- **[Origami Split-Plot](https://lunganlungpg.github.io/origami-splitplot/)** — Unfold 3D nested & crossed trials to visualize error strata ([code](https://github.com/lunganlungpg/origami-splitplot))
-- **[Splines](https://lunganlungpg.github.io/Splines/)** — Interactive basis functions and smooth curve assembly ([code](https://github.com/lunganlungpg/Splines))
-- **[Gradient Boosting](https://lunganlungpg.github.io/gradient-boosting-/)** — Three interactive experiments and a quiz ([code](https://github.com/lunganlungpg/gradient-boosting-))
-- **[Gaussian Processes](https://lunganlungpg.github.io/gaussian-process-/)** — Add observations, switch kernels, and watch uncertainty update ([code](https://github.com/lunganlungpg/gaussian-process-))
-- **[The RBF Kernel](https://lunganlungpg.github.io/rbf-kernel-/)** — Tune $\gamma$ and watch decision boundaries reshape live ([code](https://github.com/lunganlungpg/rbf-kernel-))
-- **[Crowd Kitchen DoE](https://lunganlungpg.github.io/crowd-kitchen-doe/)** — Incomplete-block ranking of 20 items with 3 tastings per judge ([code](https://github.com/lunganlungpg/crowd-kitchen-doe))
-- **[Art from Latin Squares](https://lunganlungpg.github.io/art-generative-latin/)** — Generative posters & quilts carrying visual combinatorial proofs ([code](https://github.com/lunganlungpg/art-generative-latin))
+- [**Origami Split-Plot**](https://lunganlungpg.github.io/origami-splitplot/): unfold nested and crossed trials in 3D to see their error strata ([code](https://github.com/lunganlungpg/origami-splitplot))
+- [**Splines**](https://lunganlungpg.github.io/Splines/): build a smooth curve from its basis functions ([code](https://github.com/lunganlungpg/Splines))
+- [**Gradient Boosting**](https://lunganlungpg.github.io/gradient-boosting-/): three interactive experiments and a quiz ([code](https://github.com/lunganlungpg/gradient-boosting-))
+- [**Gaussian Processes**](https://lunganlungpg.github.io/gaussian-process-/): add observations, switch kernels and watch the uncertainty change ([code](https://github.com/lunganlungpg/gaussian-process-))
+- [**The RBF Kernel**](https://lunganlungpg.github.io/rbf-kernel-/): tune gamma and watch the decision boundary bend ([code](https://github.com/lunganlungpg/rbf-kernel-))
+- [**Crowd Kitchen DoE**](https://lunganlungpg.github.io/crowd-kitchen-doe/): rank 20 dishes when each judge can taste only three ([code](https://github.com/lunganlungpg/crowd-kitchen-doe))
+- [**Art from Latin Squares**](https://lunganlungpg.github.io/art-generative-latin/): posters and quilts that carry a proof ([code](https://github.com/lunganlungpg/art-generative-latin))
 
 </details>
 
----
-
-## Installable Research Software
+## Install
 
 <details>
-<summary><b>Quick-Install Commands (R · Python · Docker)</b></summary>
+<summary><b>Commands for R, Python and Docker</b></summary>
 <br>
 
 **R** (`agristat`, `maxmindesign`, `agrirf`, `agrisvm`, `aimlsptm`, `rabidoctor`)
@@ -154,26 +152,11 @@ docker run --rm ghcr.io/lunganlungpg/rabi-crop-doctor
 
 </details>
 
----
+## Background
 
-## Tech Stack
+- PhD in Agricultural Statistics, ICAR-IASRI, New Delhi (ongoing)
+- MSc in Agricultural Statistics, Dr. Rajendra Prasad Central Agricultural University, Pusa
+- BSc (Hons.) in Agriculture, Central Agricultural University, Imphal
+- BSc in Zoology, Manipur University
 
-<p>
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Shiny%20%2F%20webR-447099?style=flat-square&logo=posit&logoColor=white" alt="Shiny / webR">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-</p>
-
----
-
-## Academic Background
-
-- **Ph.D. in Agricultural Statistics** — ICAR-IASRI, New Delhi *(ongoing)*
-- **M.Sc. in Agricultural Statistics** — Dr. Rajendra Prasad Central Agricultural University, Pusa
-- **B.Sc. (Hons.) in Agriculture** — Central Agricultural University, Imphal
-- **B.Sc. in Zoology** — Manipur University
+Wheat yields: Mercer and Hall, 1911. The growth curves are sketches; the flight days and seed numbers come from the linked repositories. [How the figures are drawn](tools/draw.py)
